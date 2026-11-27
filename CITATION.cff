@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you reference this work, please cite it as below."
+title: "Eidon Labs Proof Lab: Erdős Problem #7, verified reproduction and extension hunt"
+authors:
+  - name: "Eidon Labs Inc"
+date-released: 2026-11-26
+url: "https://github.com/EidonLabsInc/proof-lab"
+repository-code: "https://github.com/EidonLabsInc/proof-lab"
+license: Apache-2.0
