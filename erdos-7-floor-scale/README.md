@@ -53,8 +53,7 @@ beyond the search result.
 
 ## Deposit copies
 
-Zenodo: [DOI and URL to be inserted here once the deposit is
-published; this line is the single place to fill in]
+Zenodo: DOI 10.5281/zenodo.24642373, https://zenodo.org/records/24642373
 Internet Archive: [item URL to be inserted here once the item is
 published]
 
